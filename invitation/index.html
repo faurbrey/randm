@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>R & M</title>
+  <meta name="description" content="You are cordially invited to the wedding of Rhayan and Memorina — June 27, 2026" />
+  <meta name="theme-color" content="#8EA58C" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Josefin+Sans:wght@300;400;500;600;700&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet" />
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- FRONT PAGE — Rings Splash Screen                    -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section id="front-page" class="front-page">
+    <!-- Floating leaves background -->
+    <div class="leaves-bg">
+      <div class="leaf leaf-1">🌿</div>
+      <div class="leaf leaf-2">🍃</div>
+      <div class="leaf leaf-3">🌿</div>
+      <div class="leaf leaf-4">🍃</div>
+      <div class="leaf leaf-5">🌿</div>
+      <div class="leaf leaf-6">🍃</div>
+    </div>
+
+    <div class="front-content">
+      <div class="initials-row">
+        <span class="initial">R</span>
+        <span class="initial-and">&</span>
+        <span class="initial">M</span>
+      </div>
+      <p class="front-date-label">06 . 27 . 2026</p>
+
+      <div class="ring-wrapper skeleton-wrapper" id="ring-btn">
+        <div class="ring-glow"></div>
+        <img src="assets/couple.jpg" alt="Rhayan and Memorina" class="ring-image skeleton-img" />
+        <div class="ring-pulse"></div>
+      </div>
+
+      <p class="tap-hint">
+        <span class="tap-icon">(っ˶ ˘ ᵕ˘)ˆᵕ ˆ˶ς)</span> Tap the couple to open
+      </p>
+    </div>
+
+    <!-- Decorative corners -->
+    <div class="corner corner-tl"></div>
+    <div class="corner corner-tr"></div>
+    <div class="corner corner-bl"></div>
+    <div class="corner corner-br"></div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- MAIN INVITATION (hidden until rings tapped)        -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <main id="invitation" class="invitation hidden">
+
+    <!-- Background Audio -->
+    <audio id="bg-music" loop>
+      <source src="assets/bgm.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Background music toggle -->
+    <button id="music-toggle" class="music-toggle" aria-label="Toggle Music">
+      <span class="music-icon">♫</span>
+    </button>
+
+    <!-- ─── SECTION 1: Hero / Cordially Invited ─── -->
+    <section id="section-hero" class="section section-hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="invite-text" data-aos="fade-up" data-aos-duration="1000">
+          <span class="invite-big">YOU'RE</span>
+          <span class="invite-small">cordially</span>
+          <span class="invite-big">INVITED</span>
+        </div>
+
+        <p class="invite-caption" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+          To witness and celebrate the union of two hearts bound together by love, faith, and the grace of God.
+        </p>
+
+        <div class="couple-photo-wrapper" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1200">
+          <div class="couple-frame skeleton-wrapper">
+            <img src="assets/couple1.jpg" alt="Rhayan and Memorina" class="couple-photo skeleton-img" loading="lazy" />
+          </div>
+          <div class="couple-frame-border"></div>
+        </div>
+
+        <div class="couple-names" data-aos="fade-up" data-aos-delay="700" data-aos-duration="1000">
+          <span class="groom-name">RHAYAN</span>
+          <span class="couple-and">and</span>
+          <span class="bride-name">MEMORINA</span>
+        </div>
+      </div>
+
+      <!-- Decorative separator -->
+      <div class="section-divider">
+        <svg viewBox="0 0 200 20" class="divider-svg" data-aos="draw-line">
+          <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#738A6E" stroke-width="1.5" opacity="0.5" />
+        </svg>
+      </div>
+    </section>
+    <!-- ─── SECTION 2: Our Story ─── -->
+    <section id="section-story" class="section section-story">
+      <div class="section-header" data-aos="fade-up">
+        <div class="ornament">✦</div>
+        <h2 class="section-title">Our Story</h2>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="story-timeline">
+        <div class="story-item" data-aos="fade-up">
+          <div class="story-image-wrapper skeleton-wrapper">
+            <img src="assets/story1.jpg" alt="Where it all began" class="story-image skeleton-img" loading="lazy" />
+          </div>
+          <div class="story-content">
+            <h3 class="story-title">A Chance Encounter</h3>
+            <p class="story-text">
+              It all started in the most unexpected of places—a local grocery store. Amidst the busy aisles and everyday
+              chores, our paths crossed. What began as a simple exchange of smiles and small talk quickly blossomed into
+              a friendship we both deeply cherished.
+            </p>
+          </div>
+        </div>
+
+        <div class="story-item reverse" data-aos="fade-up" data-aos-delay="100">
+          <div class="story-image-wrapper skeleton-wrapper">
+            <img src="assets/story2.jpg" alt="Growing closer" class="story-image skeleton-img" loading="lazy" />
+          </div>
+          <div class="story-content">
+            <h3 class="story-title">Growing Together</h3>
+            <p class="story-text">
+              From sharing snacks to sharing our dreams, we found comfort in each other's presence. Every moment spent
+              together was filled with laughter and unconditional support, making us realize that we had found something
+              truly special.
+            </p>
+          </div>
+        </div>
+
+        <div class="story-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="story-image-wrapper skeleton-wrapper">
+            <img src="assets/story3.jpg" alt="Falling in love" class="story-image skeleton-img" loading="lazy" />
+          </div>
+          <div class="story-content">
+            <h3 class="story-title">Falling in Love</h3>
+            <p class="story-text">
+              As days turned into months, the grocery aisles became the backdrop of our growing romance. Every
+              conversation deepened our bond, and it wasn't long before we both knew this was the start of something
+              beautiful and lasting.
+            </p>
+          </div>
+        </div>
+
+        <div class="story-item reverse" data-aos="fade-up" data-aos-delay="300">
+          <div class="story-image-wrapper skeleton-wrapper">
+            <img src="assets/story4.jpg" alt="Our promise" class="story-image skeleton-img" loading="lazy" />
+          </div>
+          <div class="story-content">
+            <h3 class="story-title">The Promise</h3>
+            <p class="story-text">
+              Now, holding hands in front of the same place where our journey began, we are ready to take the next big
+              step. We can't wait to write the rest of our story with you by our side as we promise to love each other
+              for a lifetime.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 200 20" class="divider-svg" data-aos="draw-line">
+          <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#738A6E" stroke-width="1.5" opacity="0.5" />
+        </svg>
+      </div>
+    </section>
+
+
+    <!-- ─── SECTION 2: Entourage ─── -->
+    <section id="section-entourage" class="section section-entourage">
+      <div class="section-header" data-aos="fade-up">
+        <div class="ornament">✦</div>
+        <h2 class="section-title">Entourage</h2>
+        <div class="ornament">✦</div>
+      </div>
+
+      <!-- Parents -->
+      <div class="entourage-group" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="group-title">Parents of the Groom</h3>
+        <p class="entourage-name">Romeo Bautista <span class="deceased">✝</span></p>
+        <p class="entourage-name">Teodora Bautista</p>
+      </div>
+
+      <div class="entourage-group" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="group-title">Parents of the Bride</h3>
+        <p class="entourage-name">Manuel B. Maganis Sr. <span class="deceased">✝</span></p>
+        <p class="entourage-name">Avelina M. Maganis</p>
+      </div>
+
+      <div class="entourage-divider" data-aos="fade-up"></div>
+
+      <!-- Siblings -->
+      <div class="entourage-row">
+        <div class="entourage-group" data-aos="fade-right" data-aos-delay="100">
+          <h3 class="group-title">Brother of the Groom</h3>
+          <p class="entourage-name">Rommel Bautista</p>
+        </div>
+        <div class="entourage-group" data-aos="fade-left" data-aos-delay="200">
+          <h3 class="group-title">Brother of the Bride</h3>
+          <p class="entourage-name">Ramil Maganis</p>
+        </div>
+      </div>
+
+      <div class="entourage-divider" data-aos="fade-up"></div>
+
+      <!-- Principal Sponsors -->
+      <div class="entourage-group principal-sponsors" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="group-title">Principal Sponsors</h3>
+        <div class="sponsors-grid">
+          <p class="entourage-name">Mr. and Mrs. Reymundo Asejo</p>
+          <p class="entourage-name">Mr. Edwin Asuncion</p>
+          <p class="entourage-name">Mr. and Mrs. Benjo Pablico</p>
+          <p class="entourage-name">Mr. and Mrs. Roel Fabros</p>
+          <p class="entourage-name">Mr. and Mrs. Christopher Geronimo</p>
+          <p class="entourage-name">Mr. Joven Fabillan</p>
+          <p class="entourage-name">Mr. and Mrs. Dexter Plasente</p>
+          <p class="entourage-name">Mr. Jhoey Subia</p>
+          <p class="entourage-name">Mr. and Mrs. Benedicto Mangibin</p>
+          <p class="entourage-name">Ms. Aurora Gevera</p>
+          <p class="entourage-name">Mr. and Mrs. Brando Alvares</p>
+          <p class="entourage-name">Ms. Jenivie Galapon</p>
+          <p class="entourage-name">Ms. Arlene Ferrer</p>
+          <p class="entourage-name">Mr. and Mrs. Jose Abad Jr.</p>
+          <p class="entourage-name">Mr. and Mrs. Loidan Acosta</p>
+          <p class="entourage-name">Mr. and Mrs. Arellano</p>
+          <p class="entourage-name">Mr. and Mrs. Randy Marsada</p>
+          <p class="entourage-name">Mr. Conrado Mangibin</p>
+          <p class="entourage-name">Mr. and Mrs. Romulo Mangibin</p>
+          <p class="entourage-name">Mr. and Mrs. Romeo Dagiw-as</p>
+        </div>
+      </div>
+
+      <div class="entourage-divider" data-aos="fade-up"></div>
+
+      <!-- Best Man & Maid of Honor -->
+      <div class="entourage-row">
+        <div class="entourage-group" data-aos="fade-right" data-aos-delay="100">
+          <h3 class="group-title">Best Man</h3>
+          <p class="entourage-name">Mr. Rodel Bautista</p>
+        </div>
+        <div class="entourage-group" data-aos="fade-left" data-aos-delay="200">
+          <h3 class="group-title">Maid of Honor</h3>
+          <p class="entourage-name">Ms. Abegail Suarez</p>
+        </div>
+      </div>
+
+      <div class="entourage-divider" data-aos="fade-up"></div>
+
+      <!-- Secondary Sponsors -->
+      <div class="entourage-group" data-aos="fade-up">
+        <h3 class="group-title secondary-title">Secondary Sponsors</h3>
+      </div>
+
+      <div class="secondary-grid">
+        <div class="entourage-group" data-aos="fade-up" data-aos-delay="100">
+          <h4 class="sub-group-title">🕯️ Candle</h4>
+          <p class="entourage-name">Manuel Maganis Jr.</p>
+          <p class="entourage-name">Janelle Agbisit</p>
+        </div>
+        <div class="entourage-group" data-aos="fade-up" data-aos-delay="200">
+          <h4 class="sub-group-title">🪢 Cord</h4>
+          <p class="entourage-name">Rowel John Maganis</p>
+          <p class="entourage-name">Raquel Salvador</p>
+        </div>
+        <div class="entourage-group" data-aos="fade-up" data-aos-delay="300">
+          <h4 class="sub-group-title">🧣 Veil</h4>
+          <p class="entourage-name">Romel Maganis</p>
+          <p class="entourage-name">Rhoda Agbisit</p>
+        </div>
+      </div>
+
+      <div class="entourage-divider" data-aos="fade-up"></div>
+
+      <!-- Groomsmen & Bridesmaids -->
+      <div class="entourage-row">
+        <div class="entourage-group" data-aos="fade-right" data-aos-delay="100">
+          <h3 class="group-title">Groomsmen</h3>
+          <p class="entourage-name">Fidel Mendoza</p>
+          <p class="entourage-name">Mark Christian Geronimo</p>
+        </div>
+        <div class="entourage-group" data-aos="fade-left" data-aos-delay="200">
+          <h3 class="group-title">Bridesmaids</h3>
+          <p class="entourage-name">Mary Rose Tan</p>
+          <p class="entourage-name">Lermacel Mangibin</p>
+        </div>
+      </div>
+
+      <div class="entourage-divider" data-aos="fade-up"></div>
+
+      <!-- Bearers & Flower Girls -->
+      <div class="bearers-grid">
+        <div class="entourage-group" data-aos="fade-up" data-aos-delay="100">
+          <h4 class="sub-group-title">💍 Ring Bearer</h4>
+          <p class="entourage-name">Zoe Bautista</p>
+        </div>
+        <div class="entourage-group" data-aos="fade-up" data-aos-delay="200">
+          <h4 class="sub-group-title">🪙 Coin Bearer</h4>
+          <p class="entourage-name">Dyan Castillo</p>
+        </div>
+        <div class="entourage-group" data-aos="fade-up" data-aos-delay="300">
+          <h4 class="sub-group-title">📖 Bible Bearer</h4>
+          <p class="entourage-name">Terence Jamiro Galido</p>
+        </div>
+      </div>
+
+      <div class="entourage-group" data-aos="fade-up" data-aos-delay="100">
+        <h4 class="sub-group-title">🌸 Flower Girls</h4>
+        <p class="entourage-name">Emmanuel Maganis</p>
+        <p class="entourage-name">Princess Mae Maganis</p>
+        <p class="entourage-name">Zhyrille Asejo</p>
+      </div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 200 20" class="divider-svg" data-aos="draw-line">
+          <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#738A6E" stroke-width="1.5" opacity="0.5" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ─── SECTION 3: Dress Code ─── -->
+    <section id="section-dresscode" class="section section-dresscode">
+      <div class="section-header" data-aos="fade-up">
+        <div class="ornament">✦</div>
+        <h2 class="section-title">Dress Code</h2>
+        <div class="ornament">✦</div>
+      </div>
+
+      <p class="dresscode-text" data-aos="fade-up" data-aos-delay="100">
+        We kindly encourage our beloved guests to wear any color within the <strong>touch of green</strong> — from deep
+        forest tones to soft sage hues.
+      </p>
+
+      <div class="color-palette" data-aos="fade-up" data-aos-delay="200">
+        <div class="color-swatch">
+          <div class="swatch" style="background:#344C3D"></div>
+          <span class="swatch-label">Evergreen</span>
+        </div>
+        <div class="color-swatch">
+          <div class="swatch" style="background:#738A6E"></div>
+          <span class="swatch-label">Moss</span>
+        </div>
+        <div class="color-swatch">
+          <div class="swatch" style="background:#8EA58C"></div>
+          <span class="swatch-label">Sage</span>
+        </div>
+        <div class="color-swatch">
+          <div class="swatch" style="background:#BFCFBB"></div>
+          <span class="swatch-label">Mint</span>
+        </div>
+        <div class="color-swatch">
+          <div class="swatch" style="background:#D7E4D3"></div>
+          <span class="swatch-label">Sage Hint</span>
+        </div>
+      </div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 200 20" class="divider-svg" data-aos="draw-line">
+          <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#738A6E" stroke-width="1.5" opacity="0.5" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ─── SECTION 4: Date & Countdown ─── -->
+    <section id="section-date" class="section section-date">
+      <div class="section-header" data-aos="fade-up">
+        <div class="ornament">✦</div>
+        <h2 class="section-title">Save the Date</h2>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="date-display" data-aos="zoom-in" data-aos-delay="100">
+        <span class="date-day-name">Saturday</span>
+        <div class="date-number-row">
+          <span class="date-month">June</span>
+          <span class="date-number">27</span>
+          <span class="date-year">2026</span>
+        </div>
+        <span class="date-time">at 8:00 in the morning</span>
+      </div>
+
+      <div class="countdown" data-aos="fade-up" data-aos-delay="300">
+        <div class="countdown-item">
+          <span class="countdown-number" id="cd-days">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="cd-hours">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="cd-minutes">00</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="cd-seconds">00</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 200 20" class="divider-svg" data-aos="draw-line">
+          <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#738A6E" stroke-width="1.5" opacity="0.5" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ─── SECTION 5: Venue / Maps ─── -->
+    <section id="section-venue" class="section section-venue">
+      <div class="section-header" data-aos="fade-up">
+        <div class="ornament">✦</div>
+        <h2 class="section-title">Venue</h2>
+        <div class="ornament">✦</div>
+      </div>
+
+      <!-- Ceremony -->
+      <div class="venue-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="venue-icon">⛪</div>
+        <h3 class="venue-type">Wedding Ceremony</h3>
+        <h4 class="venue-name">San Isidro Labrador Parish</h4>
+        <p class="venue-address">Gen Geronimo, Quezon City, 1119 Metro Manila</p>
+        <p class="venue-time">8:00 AM</p>
+        <div class="venue-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3859.3!2d121.0!3d14.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397b7a1c7f5a4f1%3A0x1!2sSan%20Isidro%20Labrador%20Parish%2C%20Gen%20Geronimo%2C%20Quezon%20City!5e0!3m2!1sen!2sph!4v1"
+            width="100%" height="250" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="San Isidro Labrador Parish Map">
+          </iframe>
+        </div>
+        <a class="venue-directions-btn"
+          href="https://www.google.com/maps/search/San+Isidro+Labrador+Parish+Gen+Geronimo+Quezon+City" target="_blank"
+          rel="noopener">
+          📍 Get Directions
+        </a>
+      </div>
+
+      <!-- Reception -->
+      <div class="venue-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="venue-icon">🍽️</div>
+        <h3 class="venue-type">Wedding Reception</h3>
+        <h4 class="venue-name">Cabalen Restaurant</h4>
+        <p class="venue-address">67 West Ave, Quezon City, 1105 Metro Manila</p>
+        <p class="venue-time">12:00 PM</p>
+        <div class="venue-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3860.5!2d121.03!3d14.63!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397b63b0a1b1c1d%3A0x2!2sCabalen%20Restaurant%2C%2067%20West%20Ave%2C%20Quezon%20City!5e0!3m2!1sen!2sph!4v1"
+            width="100%" height="250" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Cabalen Restaurant Map">
+          </iframe>
+        </div>
+        <a class="venue-directions-btn"
+          href="https://www.google.com/maps/search/Cabalen+Restaurant+67+West+Ave+Quezon+City" target="_blank"
+          rel="noopener">
+          📍 Get Directions
+        </a>
+      </div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 200 20" class="divider-svg" data-aos="draw-line">
+          <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#738A6E" stroke-width="1.5" opacity="0.5" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ─── SECTION 6: Timeline ─── -->
+    <section id="section-timeline" class="section section-timeline">
+      <div class="section-header" data-aos="fade-up">
+        <div class="ornament">✦</div>
+        <h2 class="section-title">Wedding Timeline</h2>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-icon">⛪</div>
+            <h4>Wedding Ceremony</h4>
+            <p>8:00 AM</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-icon">📸</div>
+            <h4>Photo Opportunity</h4>
+            <p>10:00 AM</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-icon">🥂</div>
+            <h4>Wedding Reception</h4>
+            <p>12:00 PM</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-icon">🍴</div>
+            <h4>Wedding Lunch</h4>
+            <p>12:30 PM</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="500">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-icon">🎉</div>
+            <h4>Party & Games</h4>
+            <p>2:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 200 20" class="divider-svg" data-aos="draw-line">
+          <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#738A6E" stroke-width="1.5" opacity="0.5" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ─── GENTLE REMINDERS ─── -->
+    <section id="section-reminders" class="section section-request">
+      <div class="request-card" data-aos="fade-up" data-aos-duration="1000">
+        <h2 class="request-title">Gentle Reminders</h2>
+
+        <div class="reminder-item">
+          <div class="request-icon">⏰</div>
+          <h3 class="reminder-subtitle">Arrival Time</h3>
+          <p class="request-text">
+            We kindly ask our guests to arrive by 8:00 AM to allow time for parking and to find a comfortable seat
+            before the ceremony begins at 9:00 AM.
+          </p>
+        </div>
+
+        <div class="reminder-item">
+          <div class="request-icon">📱</div>
+          <h3 class="reminder-subtitle">Unplugged Ceremony</h3>
+          <p class="request-text">
+            We invite you to be fully present with us during our ceremony. Please turn off your phones and cameras. We
+            have hired professionals to capture these moments and promise to share them with you!
+          </p>
+        </div>
+
+        <div class="reminder-item">
+          <div class="request-icon">🎁</div>
+          <h3 class="reminder-subtitle">Gifts</h3>
+          <p class="request-text">
+            With all that we have, we've been truly blessed. Your presence and prayers are all that we request. But if
+            you desire to give nonetheless, a monetary gift is one we suggest to help us build our future together.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Footer ─── -->
+    <footer class="footer">
+      <div class="footer-ornament">
+        <svg viewBox="0 0 200 20" class="divider-svg" data-aos="draw-line">
+          <path d="M0,10 Q50,0 100,10 Q150,20 200,10" fill="none" stroke="#738A6E" stroke-width="1.5" opacity="0.4" />
+        </svg>
+      </div>
+      <p class="footer-names">RHAYAN <span>&</span> MEMORINA</p>
+      <p class="footer-date">06 . 27 . 2026</p>
+      <p class="footer-tagline">Two hearts, one love, forever together.</p>
+      <p class="footer-credit">🤍</p>
+    </footer>
+
+  </main>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
